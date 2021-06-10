@@ -32,7 +32,7 @@ This value sets the range at which PSF models are varied in axial direction. (de
 File path to either the calibration file (YAML file format) or binary LUT file.
 
 ### RAM Usage:
-This field shows the estimated RAM usage for LUT dependend on lateral/axial range and step size as well as the window size. 
+This field shows the estimated RAM usage for LUT depended on lateral/axial range and step size as well as the window size. 
 
 ### Generate:
 Press this button to start generating the LUT.
@@ -49,10 +49,10 @@ This field is used to set the image pixel size of the to be analysed localizatio
 This field is used to set the pixel photon conversion factor, which is camera specific in photons per AD counts.
 
 ### EM Gain:
-This field is used to set EM Gain of the EM-CCD camera used during the image acquisiton of the experiment. If not used set this value to 1.
+This field is used to set EM Gain of the EM-CCD camera used during the image acquisition of the experiment. If not used set this value to 1.
 
 ### Baseline:
-This field is used to set camera baseline in AD counts. Typicall, camera add some counts to each pixel. If not used set this value to 0.
+This field is used to set camera baseline in AD counts. Typically, camera add some counts to each pixel. If not used set this value to 0.
 
 ## General
 In this tab general settings are selected for fitting and post processing (save rendered image/localizations). The directory in which the rendered image and/or the resulting localization table (as CSV) can be selected by the field [Output Path](https://github.com/CURTLab/IJLookUpSTORM/wiki/Usage#output-path).
@@ -60,12 +60,16 @@ In this tab general settings are selected for fitting and post processing (save 
 [[images/page3.png]]
 
 ### Threshold:
+This field is used to set for finding single emitter signal candidates in AD counts. Signals (local background is subtracted) with values below this threshold are rejected. This field can be changed during analysis. Threshold is a unsigned short value (0-65535).
 
 ### Render Scale:
+This field set the magnification from the original localization microscopy stack image size used for rendering. If this value is too high (scale > 1/lateral-delta) a LookUpSTORM warns the used (there could be artefacts in the rendering image since localizations are discrete in xyz).
 
 ### Max Iterations:
+This field is used to sets the maximum iterations for the Gauss-Newton algorithm. (default is 5)
 
 ### Delta Epsilon:
+This field is used to sets the residual squared difference stop value used by the Gauss-Newton fitting algorithm. (default is 1E-2)
 
 ### Output Path:
-
+This field is used to select an output path for the results of the analysis.
