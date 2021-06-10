@@ -38,9 +38,34 @@ This field shows the estimated RAM usage for LUT dependend on lateral/axial rang
 Press this button to start generating the LUT.
 
 ## Image Setup
+LookUpSTORM calculates the photon count and Cramer-Rao lower bound (CRLB) of fitted single emitter signals. Therefore, the camera pixel values are required. LookUpSTORM can only manage EM-CCD cameras at the moment, however the EM-Gain can set to be 1 if only a CCD camera is used.
 
 [[images/page2.png]]
 
+### Input PixelSize:
+This field is used to set the image pixel size of the to be analysed localization microscopy image stack in nm.
+
+### ADU:
+This field is used to set the pixel photon conversion factor, which is camera specific in photons per AD counts.
+
+### EM Gain:
+This field is used to set EM Gain of the EM-CCD camera used during the image acquisiton of the experiment. If not used set this value to 1.
+
+### Baseline:
+This field is used to set camera baseline in AD counts. Typicall, camera add some counts to each pixel. If not used set this value to 0.
+
 ## General
+In this tab general settings are selected for fitting and post processing (save rendered image/localizations). The directory in which the rendered image and/or the resulting localization table (as CSV) can be selected by the field [Output Path](https://github.com/CURTLab/IJLookUpSTORM/wiki/Usage#output-path).
 
 [[images/page3.png]]
+
+### Threshold:
+
+### Render Scale:
+
+### Max Iterations:
+
+### Delta Epsilon:
+
+### Output Path:
+
