@@ -9,4 +9,4 @@ Plugin Usage and Parameters:
 * [Plugin Usage](https://github.com/CURTLab/IJLookUpSTORM/wiki/Usage)
 
 Use your own calibrations:
-* [ThunderSTORM Calibration](https://github.com/CURTLab/IJLookUpSTORM/wiki/ImportCalibration)
+* [Create Calibration using ThunderSTORM](https://github.com/CURTLab/IJLookUpSTORM/wiki/CreateCalibrationFile)
